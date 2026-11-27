@@ -10,7 +10,9 @@ import os
 from pathlib import Path
 
 # The whole entry: one line, under 200 characters.
-LINE = '★☆☆☆☆ — Monday arrived uninvited, ate the last slice of my weekend, and left a meeting in its place.'
+# Revised after re-reading: the kicker about management's five stars
+# turns a complaint into a proper one-star review with a villain.
+LINE = '★☆☆☆☆ — Monday arrived uninvited, ate the last slice of my weekend, left a meeting in its place, and somehow still got five stars from management.'
 
 
 def main() -> None:
